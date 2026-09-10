@@ -15,6 +15,6 @@ The full musculoskeletal model used in this study can be made available to quali
 
 
 ## Preprint
-https://lnkd.in/gAzUyWWW|
+doi: https://doi.org/10.64898/2026.06.03.729794
 ## Video
-https://lnkd.in/gCmjuuSg
+https://www.youtube.com/watch?v=igrNXhbCZ6Q
