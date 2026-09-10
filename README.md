@@ -8,3 +8,6 @@ python requirment
 !pip install pandas numpy matplotlib scikit-learn
 
 <img width="680" height="342" alt="Image" src="https://github.com/user-attachments/assets/61128b0f-8887-4bc9-a9ae-ee8c6b2fb238" />
+
+Preprint: https://lnkd.in/gAzUyWWW
+Video: https://lnkd.in/gCmjuuSg
