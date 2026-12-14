@@ -6,7 +6,7 @@ Understanding how and why obesity alters gait is a complex biomechanical problem
 ## Repository Contents
 All custom code used for processing the data from simulations and generating the figures in this study (including Python scripts). 
 The repository also contains simulation results as time series joint angle, moment, muscle activation derived from the simulations, and these files allow users to reproduce the main figures. 
-The full musculoskeletal model used in this study can be made available to qualified researchers upon reasonable request and requests should be directed to the corresponding author (cwchoi@bu.edu).
+The full musculoskeletal model used in this study is available at https://github.com/neumovelab/nms-reflex-obesity.
 
 
 ## python requirment
